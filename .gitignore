@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+checkpoints/
+features/
+models/
+data/images/
+data/api_sequences.json
+data/labels.json
+*.npz
+.DS_Store

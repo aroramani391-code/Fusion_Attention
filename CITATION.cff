@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Hybrid EfficientNet-Bi-LSTM with Adaptive Attention Fusion for Malware Detection and Family Classification"
+message: "If you use this code, please cite the paper."
+authors:
+  - family-names: "[Author]"
+    given-names: "[Name]"
+repository-code: "https://github.com/[author-repo]/malware-fusion-attention"
+abstract: "Reference implementation and reproducibility package: byte-image visual branch (EfficientNet-B0), API-sequence semantic branch (Bi-LSTM), adaptive attention fusion with feature-wise gating, and an XGBoost classifier head."
+keywords:
+  - malware classification
+  - multimodal fusion
+  - attention
+  - reproducibility
+license: MIT

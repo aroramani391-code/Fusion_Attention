@@ -1,0 +1,18 @@
+# Core
+numpy>=1.23
+scipy>=1.9            # mean/SD/t-CI/Wilcoxon in compute_stats.py
+pandas>=1.5
+
+# Deep learning (Stage 1)
+torch>=2.0
+torchvision>=0.15    # EfficientNet-B0
+pillow>=9.0          # byte-to-image
+pyyaml>=6.0
+
+# Classifier head (Stage 2) + metrics
+xgboost>=1.7
+scikit-learn>=1.2
+matplotlib>=3.6      # confusion-matrix PDFs
+
+# Static API extraction (optional; external tools radare2 + upx also required)
+r2pipe>=1.8
